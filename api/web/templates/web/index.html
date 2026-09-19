@@ -402,7 +402,7 @@
 
             <!-- Resume — right -->
             <div class="flex items-center gap-4">
-                <a href="{% url 'resume' %}" target="_blank" class="resume-btn hidden lg:inline-block">Resume</a>
+                {% comment %}<a href="{% url 'resume' %}" target="_blank" class="resume-btn hidden lg:inline-block">Resume</a>{% endcomment %}
 
                 <!-- Hamburger — mobile only -->
                 <button id="mobile-menu-btn" aria-label="Toggle Menu"
@@ -431,7 +431,7 @@
                         class="mono text-xl font-medium mobile-link hover:text-olive-soft transition-colors"
                         style="color:var(--black)">CONTACT</a></li>
             </ol>
-            <a href="{% url 'resume' %}" class="resume-btn mt-14 animate-fade-up" style="animation-delay:.5s">RESUME</a>
+            {% comment %}<a href="{% url 'resume' %}" class="resume-btn mt-14 animate-fade-up" style="animation-delay:.5s">RESUME</a>{% endcomment %}
         </aside>
     </nav>
 
@@ -509,7 +509,7 @@
                 <div
                     class="flex md:flex-col overflow-x-auto md:overflow-visible border-b md:border-b-0 md:border-l border-black/10">
                     <button onclick="switchTab(event,'comp-1')" class="tab-btn active">Azerimed LLC</button>
-                    <button onclick="switchTab(event,'comp-2')" class="tab-btn">Pasha Holding LLC</button>
+                    <button onclick="switchTab(event,'comp-2')" class="tab-btn">Haircheck Sp. z o.o</button>
                 </div>
                 <div class="md:px-10 py-4">
                     <div id="comp-1" class="tab-content space-y-4">
@@ -538,30 +538,29 @@
                         </ul>
                     </div>
                     <div id="comp-2" class="tab-content hidden space-y-4">
-                        <h4 class="text-xl font-bold text-black">Junior Python Backend Developer <span
-                                style="color:var(--olive-soft)">@Pasha Holding LLC</span></h4>
-                        <p class="mono text-[11px]" style="color:var(--olive-soft)">2023 – 2024 | Baku, Azerbaijan</p>
+                        <h4 class="text-xl font-bold text-black">Junior AI Engineer <span
+                                style="color:var(--olive-soft)">@Haircheck Sp. z o.o</span></h4>
+                        <p class="mono text-[11px]" style="color:var(--olive-soft)">2025 – 2026 | Warsaw, Poland</p>
                         <ul class="space-y-4 text-[16px] text-black/80">
                             <li class="flex gap-3"><span
-                                    style="color:var(--olive); margin-top:5px; font-size:9px;">▲</span>Developed RESTful
-                                APIs using Django and PostgreSQL to support backend functionality for internal web
-                                applications, serving over 10,000 daily active users.</li>
+                                    style="color:var(--olive); margin-top:5px; font-size:9px;">▲</span>Contributed to
+                                integrating AI-powered features into the clinic's Python backend, supporting automated
+                                patient data analysis and diagnostic suggestions from existing CRM records.</li>
                             <li class="flex gap-3"><span
-                                    style="color:var(--olive); margin-top:5px; font-size:9px;">▲</span>Implemented
-                                asynchronous task queues with Celery and Redis to handle background data processing
-                                efficiently, reducing job execution time by 40%.</li>
+                                    style="color:var(--olive); margin-top:5px; font-size:9px;">▲</span>Built search
+                                functionality for patient histories and treatment notes using LangChain and vector
+                                embeddings, speeding up internal lookups for doctors and staff.</li>
                             <li class="flex gap-3"><span
-                                    style="color:var(--olive); margin-top:5px; font-size:9px;">▲</span>Optimized SQL
-                                queries and database schemas, resulting in a 30% improvement in application response
-                                times.</li>
+                                    style="color:var(--olive); margin-top:5px; font-size:9px;">▲</span>Developed APIs
+                                connecting the booking system with AI models to support personalized follow-up
+                                recommendations.</li>
                             <li class="flex gap-3"><span
-                                    style="color:var(--olive); margin-top:5px; font-size:9px;">▲</span>Integrated
-                                third-party APIs and added basic authentication layers to ensure secure data handling.
-                            </li>
+                                    style="color:var(--olive); margin-top:5px; font-size:9px;">▲</span>Worked daily
+                                with the clinic's medical and operations teams to translate real needs into working
+                                backend features.</li>
                             <li class="flex gap-3"><span
                                     style="color:var(--olive); margin-top:5px; font-size:9px;">▲</span>Tech: Python,
-                                Django, PostgreSQL, Celery, Redis, Docker, Git.</li>
-                            `
+                                Django, LangChain, PostgreSQL, Git.</li>
                         </ul>
                     </div>
                 </div>
