@@ -1,4 +1,5 @@
 from django.shortcuts import render, redirect
+from django.templatetags.static import static
 from hub.models import Link 
 
 def home_view(request):
@@ -13,4 +14,4 @@ def home_view(request):
 
 
 def resume_view(request):
-    return redirect('https://drive.google.com/file/d/1WGFHmUqbUToshAHVbqQskU4n83UhhT7H/preview')
+    return redirect(static('web/resume.pdf') + '?v=2026-12')
