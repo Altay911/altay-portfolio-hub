@@ -14,4 +14,4 @@ def home_view(request):
 
 
 def resume_view(request):
-    return redirect(static('web/resume.pdf') + '?v=2026-12b')
+    return redirect(static('web/resume.pdf') + '?v=2026-12c')
